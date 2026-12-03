@@ -1,5 +1,5 @@
 {
-  "contentSha256": "16d2d13413b8450c974babca86d00f0e7e3906bb1848f74484bd15d4d63a5d9a",
+  "contentSha256": "c46c308f64b31f91be795bda8bd592824f85a39a270a9679a0dc784db2814595",
   "entryCount": 26337,
   "lists": {
     "acn": {
@@ -20,7 +20,7 @@
     "dpl": {
       "entries": 1599,
       "source": "Denied Persons List (DPL) - Bureau of Industry and Security",
-      "sourceLastUpdated": "2026-11-27T18:37:23+00:00"
+      "sourceLastUpdated": "2026-12-02T15:13:08+00:00"
     },
     "dtc": {
       "entries": 801,
