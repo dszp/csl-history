@@ -1,6 +1,6 @@
 {
-  "contentSha256": "7a9b57ba61bc686134ca1eb1bb445fd7163b85b8b788afd4151d2b1e10d1ca3b",
-  "entryCount": 26325,
+  "contentSha256": "e1686628f21dbc3f151184744ab64a69c6770cda9a12e54e773b197ad547dfe7",
+  "entryCount": 26324,
   "lists": {
     "acn": {
       "entries": 100,
@@ -10,12 +10,12 @@
     "cap": {
       "entries": 1,
       "source": "Capta List (CAP) - Treasury Department",
-      "sourceLastUpdated": "2026-12-16T14:06:14+00:00"
+      "sourceLastUpdated": "2026-12-17T19:33:15+00:00"
     },
     "cmic": {
       "entries": 68,
       "source": "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) - Treasury Department",
-      "sourceLastUpdated": "2026-12-16T14:06:14+00:00"
+      "sourceLastUpdated": "2026-12-17T19:33:15+00:00"
     },
     "dpl": {
       "entries": 1599,
@@ -40,22 +40,22 @@
     "ns-mbs-list": {
       "entries": 56,
       "source": "Non-SDN Menu-Based Sanctions List (NS-MBS List) - Treasury Department",
-      "sourceLastUpdated": "2026-12-16T14:06:14+00:00"
+      "sourceLastUpdated": "2026-12-17T19:33:15+00:00"
     },
     "plc": {
       "entries": 78,
       "source": "Palestinian Legislative Council List (PLC) - Treasury Department",
-      "sourceLastUpdated": "2026-12-16T14:06:14+00:00"
+      "sourceLastUpdated": "2026-12-17T19:33:15+00:00"
     },
     "sdn": {
-      "entries": 19618,
+      "entries": 19617,
       "source": "Specially Designated Nationals (SDN) - Treasury Department",
-      "sourceLastUpdated": "2026-12-16T14:06:12+00:00"
+      "sourceLastUpdated": "2026-12-17T19:33:12+00:00"
     },
     "ssi": {
       "entries": 286,
       "source": "Sectoral Sanctions Identifications List (SSI) - Treasury Department",
-      "sourceLastUpdated": "2026-12-16T14:06:14+00:00"
+      "sourceLastUpdated": "2026-12-17T19:33:15+00:00"
     },
     "uvl": {
       "entries": 222,
