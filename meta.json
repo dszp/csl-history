@@ -1,6 +1,6 @@
 {
-  "contentSha256": "930d5fe25868f144f4f66944511933de7095495c6c114f6cbc839282f147eecc",
-  "entryCount": 26342,
+  "contentSha256": "bdca1e698530fa6459431453f27fb4b12f41e460092acd5595ab722ffd698502",
+  "entryCount": 26390,
   "lists": {
     "acn": {
       "entries": 100,
@@ -28,9 +28,9 @@
       "sourceLastUpdated": "2026-07-24T00:00:00+00:00"
     },
     "el": {
-      "entries": 3426,
+      "entries": 3474,
       "source": "Entity List (EL) - Bureau of Industry and Security",
-      "sourceLastUpdated": "2026-12-14T20:54:46+00:00"
+      "sourceLastUpdated": "2026-12-18T20:10:07+00:00"
     },
     "meu": {
       "entries": 70,
