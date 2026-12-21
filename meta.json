@@ -1,11 +1,11 @@
 {
-  "contentSha256": "bdca1e698530fa6459431453f27fb4b12f41e460092acd5595ab722ffd698502",
-  "entryCount": 26390,
+  "contentSha256": "07f9e204acf98a4fc57e57683c10b571c04c311e3773242ff12ded98ce922ac2",
+  "entryCount": 26391,
   "lists": {
     "acn": {
-      "entries": 100,
+      "entries": 101,
       "source": "Nonproliferation Sanctions (ACN) - State Department",
-      "sourceLastUpdated": "2026-12-01T17:58:20+00:00"
+      "sourceLastUpdated": "2026-12-21T12:43:18+00:00"
     },
     "cap": {
       "entries": 1,
