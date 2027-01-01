@@ -16,5 +16,11 @@
     "rawSha256": "b225949980b15d35f3bcfc7380fd5f0a4877ac4ad21f44b140c0523267a856b5",
     "tag": "raw-2026-12",
     "contentCommit": "01e9a17c65f284325c29f0309ba94d679609ad2b"
+  },
+  {
+    "month": "2027-01",
+    "rawSha256": "630287230504ce0409195bf0fb2ab19ad38f2bda212ffca5a0b2094abbce2548",
+    "tag": "raw-2027-01",
+    "contentCommit": "cdeb824e3e7e6f09657691a165c2607896910541"
   }
 ]
